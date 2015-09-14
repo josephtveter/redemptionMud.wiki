@@ -1,0 +1,1 @@
+These are the user stories for the Global Features such as death and respawn.
